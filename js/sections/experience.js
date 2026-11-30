@@ -12,8 +12,13 @@ const jobs = [
         highlights: [
             "Architected and led development of a no-code LLM platform (AgentOS) used across multiple engineering teams for RCA, log analysis, provisioning, and documentation workflows.",
             "Designed a modular multi-agent orchestration framework using React Flow, integrating RAG pipelines (vector DB) and temporal knowledge graphs to improve contextual reasoning and task execution.",
+<<<<<<< HEAD
             "Built scalable LLM orchestration infrastructure with tracing, retry/backoff strategies, and execution guards, improving reliability of multi-agent workflows under constrained GPU resources.",
             "Deployed GPU-backed LLM infrastructure on a 4-node Cisco UCS cluster with 4 H200s and 2 A100s (Kubernetes, Ollama, MLflow, NGINX load-balancing, Milvus, Neo4j), supporting 12+ teams daily.",
+=======
+            "Built scalable LLM orchestration infrastructure with tracing, retry/backoff strategies, and execution guards, improving reliability of multi-agent workflows under constrained GPU resources (A100 cluster).",
+            "Deployed GPU-backed LLM infrastructure on a 4-node Cisco UCS cluster (Ollama, NGINX load-balancing, Milvus, Neo4j), supporting 12+ teams daily.",
+>>>>>>> master
             "Co-developed an LLM-powered RCA system leveraging eBPF (Tetragon) telemetry and temporal graphs to automate incident investigation with end-to-end lineage tracking.",
             "Mentored engineers, including guiding a tech talk on mixture-of-experts; mentee later led development of a network digital twin.",
         ],

@@ -36,6 +36,19 @@ const groups = [
         label: "On my own time",
         projects: [
             {
+<<<<<<< HEAD
+=======
+                name: "rootedbranches.app",
+                url: "https://rootedbranches.app",
+                status: "Live",
+                body: [
+                    "A family tree that relatives edit together on one canvas, live over WebSockets. Every change goes into a write-ahead event log before anything else touches it.",
+                    "That log paid for itself the day one of my own test loops deleted 21 relatives from our real family tree while I watched. All 21 are back.",
+                ],
+                tags: ["Yjs", "React Flow", "WebSockets"],
+            },
+            {
+>>>>>>> master
                 name: "Frontier",
                 status: "In progress",
                 body: [
@@ -43,6 +56,7 @@ const groups = [
                 ],
                 tags: [],
             },
+<<<<<<< HEAD
             {
                 name: "rootedbranches.app",
                 url: "https://rootedbranches.app",
@@ -52,6 +66,8 @@ const groups = [
                 ],
                 tags: ["Yjs", "React Flow", "WebSockets"],
             },
+=======
+>>>>>>> master
         ],
     },
 ];
@@ -72,7 +88,10 @@ export default {
             .map(
                 (group) => `
                 <h3 class="group-label">${group.label}</h3>
+<<<<<<< HEAD
                 ${group.intro ? `<p class="group-intro">${group.intro}</p>` : ""}
+=======
+>>>>>>> master
                 <ul class="rows">
                     ${group.projects
                         .map(
