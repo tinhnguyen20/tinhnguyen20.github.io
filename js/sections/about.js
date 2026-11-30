@@ -12,6 +12,8 @@ export default {
                     Hi, I'm Tinh. I build platforms that other engineers build on top of. For the
                     last few years at Cisco that meant the plumbing that lets teams put LLM agents
                     to work: the workflow editor, the RAG pipelines, and the GPU boxes underneath.
+<<<<<<< HEAD
+=======
                 </p>
                 <p>
                     I got into software through MOOCs around 2009, out of plain curiosity, and
@@ -30,6 +32,7 @@ export default {
                     their corner. One mentee I helped with a tech talk on mixture-of-experts went on
                     to lead development of a network digital twin. That one was all them, but I
                     did enjoy watching it.
+>>>>>>> master
                 </p>
             </div>
         `;
