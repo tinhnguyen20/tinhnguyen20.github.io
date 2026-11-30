@@ -12,8 +12,8 @@ const jobs = [
         highlights: [
             "Architected and led development of a no-code LLM platform (AgentOS) used across multiple engineering teams for RCA, log analysis, provisioning, and documentation workflows.",
             "Designed a modular multi-agent orchestration framework using React Flow, integrating RAG pipelines (vector DB) and temporal knowledge graphs to improve contextual reasoning and task execution.",
-            "Built scalable LLM orchestration infrastructure with tracing, retry/backoff strategies, and execution guards, improving reliability of multi-agent workflows under constrained GPU resources (A100 cluster).",
-            "Deployed GPU-backed LLM infrastructure on a 4-node Cisco UCS cluster (Ollama, NGINX load-balancing, Milvus, Neo4j), supporting 12+ teams daily.",
+            "Built scalable LLM orchestration infrastructure with tracing, retry/backoff strategies, and execution guards, improving reliability of multi-agent workflows under constrained GPU resources.",
+            "Deployed GPU-backed LLM infrastructure on a 4-node Cisco UCS cluster with 4 H200s and 2 A100s (Kubernetes, Ollama, MLflow, NGINX load-balancing, Milvus, Neo4j), supporting 12+ teams daily.",
             "Co-developed an LLM-powered RCA system leveraging eBPF (Tetragon) telemetry and temporal graphs to automate incident investigation with end-to-end lineage tracking.",
             "Mentored engineers, including guiding a tech talk on mixture-of-experts; mentee later led development of a network digital twin.",
         ],
@@ -25,8 +25,8 @@ const jobs = [
         location: "San Jose, CA",
         dates: "2021 — 2023",
         highlights: [
-            "Built a plugin-extension platform with an event-driven architecture (Django + Celery), enabling cross-product interoperability and accelerating integration of 4 services and 10+ network functions (VPN, MFA, MPLS, Edge Compute, ACLs, routing).",
-            "Built a function-chaining framework to compose and deploy modular networking services on Kubernetes, letting customers sequence capabilities with automated routing and policy enforcement for scalable, multi-tenant environments.",
+            "Built Colligo, a prototype plugin-extension platform with an event-driven architecture (Django + Celery), exploring cross-product interoperability through the integration of 4 services and 10+ network functions (VPN, MFA, MPLS, Edge Compute, ACLs, routing).",
+            "Built a function-chaining framework for the prototype to compose and deploy modular networking services on Kubernetes, sequencing capabilities with automated routing and policy enforcement, designed with multi-tenant environments in mind.",
             "Integrated Auth0 for OAuth2/OIDC authentication with JWT-based token management, adding RBAC and custom scopes across teams and personas.",
         ],
         tags: ["Django", "Celery", "Kubernetes", "Auth0", "OAuth2/OIDC"],
@@ -37,10 +37,10 @@ const jobs = [
         location: "San Jose, CA",
         dates: "2020 — 2021",
         highlights: [
-            "Implemented a React-based network health dashboard with an extension marketplace, supporting UI-driven and API-based service management.",
+            "Implemented a React-based network health dashboard for the Colligo prototype, with an extension marketplace, supporting UI-driven and API-based service management.",
             "Built a CLI to scaffold and manage extensions, with CI/CD-driven packaging and distribution.",
             "Developed event-driven REST APIs for networking services including VPNaaS, MPLS, and tunneling.",
-            "Migrated deployments from Docker Swarm to Kubernetes using Helm and containerized stateful services, reducing downtime when loading new extensions.",
+            "Migrated the prototype's deployments from Docker Swarm to Kubernetes using Helm and containerized stateful services, reducing downtime when loading new extensions.",
         ],
         tags: ["React", "REST APIs", "Kubernetes", "Helm", "CI/CD"],
     },
@@ -52,7 +52,7 @@ const jobs = [
         highlights: [
             "Reduced manual QA effort by 70% by automating 85% of regression tests, implementing resilient retry and backoff mechanisms to improve reliability for asynchronous mobile and speech-processing workflows.",
         ],
-        tags: [],
+        tags: ["Google Speech APIs", "Google Translation APIs", "Selenium", "Physical device testing"],
     },
     {
         role: "Software Engineer",
