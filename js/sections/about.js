@@ -1,6 +1,5 @@
 // TODO(marketability): things worth adding later to strengthen this page —
-// - Link LinkedIn, and link Frontier once it's public
-// - Link the mixture-of-experts tech talk if there's a recording/slides
+// - Link LinkedIn
 
 export default {
     id: "about",

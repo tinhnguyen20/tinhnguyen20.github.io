@@ -37,6 +37,7 @@ const groups = [
         projects: [
             {
                 name: "Frontier",
+                url: "https://weinvest.live",
                 status: "In progress",
                 body: [
                     "A frontend for my monthly financial analysis workflow. You can screen tickers, look at the efficient frontier, and compare any month with any other.",
