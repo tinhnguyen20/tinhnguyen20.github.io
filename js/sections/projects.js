@@ -40,9 +40,9 @@ const groups = [
                 url: "https://weinvest.live",
                 status: "Alpha",
                 body: [
-                    "A frontend for my monthly financial analysis workflow. You can screen tickers, look at the efficient frontier, and compare any month with any other.",
+                    "A financial visualization tool geared towards long term investing. Analyze broader market trends and compare competitors or similar companies. Screener, Heatmap, Efficient Frontier Plot. A calculator, not financial advise.",
                 ],
-                tags: [],
+                tags: ["Market Visualizations", "Javascript"],
             },
             {
                 name: "Rootedbranches",

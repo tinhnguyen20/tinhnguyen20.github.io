@@ -344,7 +344,7 @@ a:hover {
 /* ---------- Sections ---------- */
 
 .section {
-    padding-bottom: 5rem;
+    padding-bottom: 2.5rem;
     scroll-margin-top: 4rem;
 }
 
@@ -367,7 +367,7 @@ a:hover {
 
 @media (min-width: 1024px) {
     .section {
-        padding-bottom: 7rem;
+        padding-bottom: 3.5rem;
         scroll-margin-top: 6rem;
     }
     .section-title {

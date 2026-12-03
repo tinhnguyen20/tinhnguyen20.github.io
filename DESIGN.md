@@ -79,8 +79,8 @@ spacing:
   column-gap: "4rem"
   row: "1.25rem"
   date-column: "8.5rem"
-  section: "5rem"
-  section-desktop: "7rem"
+  section: "2.5rem"
+  section-desktop: "3.5rem"
 components:
   button-primary:
     backgroundColor: "{colors.accent}"
@@ -191,7 +191,7 @@ Both faces are self-hosted woff2, latin subset, variable weight (Schibsted 400-9
 
 A one-page split. Below 1024px everything stacks in a single column with a 1.5rem gutter: the intro (4.5rem top padding) with its actions visible, then the sections. At 1024px and up the gutter becomes 3rem and the 1180px shell turns into a flex row with a 4rem gap: the intro takes 44%, is sticky at full viewport height (`100dvh`), and spreads its content top-to-bottom with socials pinned at the foot; content takes 56% with 6rem top padding. The scroll-spy nav appears only at this width.
 
-Sections are separated by bottom padding (5rem mobile, 7rem desktop), not rules. Experience rows use a two-column grid from 640px: an 8.5rem date column and the body. Project rows are a flush single-column variant that starts at the content edge. Rows bleed 1.25rem past the column on each side so the hover surface has room without shifting text. The notes list uses a 10rem term column from 640px. The timing sheet splits 1.15fr / 1fr from 640px with a full-width cars cell on top.
+Sections are separated by bottom padding (2.5rem mobile, 3.5rem desktop), not rules. Experience rows use a two-column grid from 640px: an 8.5rem date column and the body. Project rows are a flush single-column variant that starts at the content edge. Rows bleed 1.25rem past the column on each side so the hover surface has room without shifting text. The notes list uses a 10rem term column from 640px. The timing sheet splits 1.15fr / 1fr from 640px with a full-width cars cell on top.
 
 ### Named Rules
 **The Still Intro Rule.** On desktop the intro column never scrolls away. Who Tinh is and how to reach out stay in view while the work moves.
@@ -245,7 +245,7 @@ A Sea Green line at 0.9375rem led by an 0.5rem Sea Green dot. Appears once, in t
 ### Do:
 - **Do** keep every color on the charcoal-and-sea-green ramp in the frontmatter; add a step of the same green before adding a hue.
 - **Do** use JetBrains Mono with tabular numerals for dates, tags, lap times, and positions, and nowhere else.
-- **Do** separate content with 1px Hairline rules and section padding (5rem / 7rem), not containers.
+- **Do** separate content with 1px Hairline rules and section padding (2.5rem / 3.5rem), not containers.
 - **Do** keep row hover to the full set: raised surface, row-lift shadow, siblings at 0.55 opacity, desktop hover pointers only.
 - **Do** use the single ease-out curve (`cubic-bezier(0.16, 1, 0.3, 1)`) for every transition, and honor reduced motion.
 - **Do** keep hit targets at 2.75rem minimum for buttons and social links.
