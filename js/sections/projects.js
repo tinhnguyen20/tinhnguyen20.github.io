@@ -38,16 +38,16 @@ const groups = [
             {
                 name: "Frontier",
                 url: "https://weinvest.live",
-                status: "In progress",
+                status: "Alpha",
                 body: [
                     "A frontend for my monthly financial analysis workflow. You can screen tickers, look at the efficient frontier, and compare any month with any other.",
                 ],
                 tags: [],
             },
             {
-                name: "rootedbranches.app",
+                name: "Rootedbranches",
                 url: "https://rootedbranches.app",
-                status: "Live",
+                status: "Beta",
                 body: [
                     "A family tree that relatives edit together on one canvas, live over WebSockets. Every change goes into a write-ahead event log before anything else touches it.",
                 ],

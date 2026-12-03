@@ -226,7 +226,7 @@ Compact and direct; one filled, one outlined.
 ### Rows (signature)
 The list unit for Experience and Projects.
 - **Structure:** date column (Data, Lichen, uppercase) beside a body of Title Small, a Lichen sub-line, Body Small paragraphs or bullets with Deep Sea Green markers, and tags. Project rows use the flush variant with no date column.
-- **Titles:** Bone, with the organization in Sea Green at 500. Linked titles stretch an invisible 8px-radius hit area over the whole row; an up-right arrow nudges 2px on hover. Status ("Live", "In progress") follows in Lichen at 0.875rem.
+- **Titles:** Bone, with the organization in Sea Green at 500. Linked titles stretch an invisible 8px-radius hit area over the whole row; an up-right arrow nudges 2px on hover. Status ("Alpha", "Beta") follows in Lichen at 0.875rem.
 - **Hover:** see Elevation. Focus draws the 2px Sea Green ring around the whole row.
 
 ### Navigation (scroll-spy)
