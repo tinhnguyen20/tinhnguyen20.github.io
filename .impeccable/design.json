@@ -370,7 +370,7 @@
       "**Do** keep every color on the charcoal-and-sea-green ramp in the frontmatter; add a step of the same green before adding a hue.",
       "**Do** use JetBrains Mono with tabular numerals for dates, tags, lap times, and positions, and nowhere else.",
       "**Do** separate content with 1px Hairline rules and section padding (5rem / 7rem), not containers.",
-      "**Do** keep row hover to the full set: raised surface, row-lift shadow, siblings at 0.55 opacity, desktop hover pointers only.",
+      "**Do** keep row hover to the full set: raised surface, row-lift shadow, siblings at 0.8 opacity, desktop hover pointers only.",
       "**Do** use the single ease-out curve (`cubic-bezier(0.16, 1, 0.3, 1)`) for every transition, and honor reduced motion.",
       "**Do** keep hit targets at 2.75rem minimum for buttons and social links."
     ],

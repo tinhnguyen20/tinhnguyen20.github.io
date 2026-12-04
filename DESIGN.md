@@ -198,7 +198,7 @@ Sections are separated by bottom padding (2.5rem mobile, 3.5rem desktop), not ru
 
 ## Elevation & Depth
 
-Flat by default. Depth appears only as a response to pointer intent: a hovered row lifts onto the raised surface with one soft, low shadow while its siblings drop to 55% opacity. The only other layering is the mobile sticky section heading, which sits over content on a 94% ground with a 10px backdrop blur and a hairline bottom edge.
+Flat by default. Depth appears only as a response to pointer intent: a hovered row lifts onto the raised surface with one soft, low shadow while its siblings drop to 80% opacity. The only other layering is the mobile sticky section heading, which sits over content on a 94% ground with a 10px backdrop blur and a hairline bottom edge.
 
 ### Shadow Vocabulary
 - **Row lift** (`box-shadow: 0 14px 32px -18px rgb(0 0 0 / 0.75)`): hovered experience and project rows, desktop with hover-capable pointers only.
@@ -225,7 +225,7 @@ Compact and direct; one filled, one outlined.
 
 ### Rows (signature)
 The list unit for Experience and Projects.
-- **Structure:** date column (Data, Lichen, uppercase) beside a body of Title Small, a Lichen sub-line, Body Small paragraphs or bullets with Deep Sea Green markers, and tags. Project rows use the flush variant with no date column.
+- **Structure:** date column (Data, Lichen, uppercase) beside a body of Title Small, a Lichen sub-line, Body Small paragraphs or bullets with Deep Sea Green markers, and tags. Project rows use the flush variant with no date column; their dates sit at the right end of the title line in the same Data style, wrapping below only when the line is too narrow.
 - **Titles:** Bone, with the organization in Sea Green at 500. Linked titles stretch an invisible 8px-radius hit area over the whole row; an up-right arrow nudges 2px on hover. Status ("Alpha", "Beta") follows in Lichen at 0.875rem.
 - **Hover:** see Elevation. Focus draws the 2px Sea Green ring around the whole row.
 
@@ -246,7 +246,7 @@ A Sea Green line at 0.9375rem led by an 0.5rem Sea Green dot. Appears once, in t
 - **Do** keep every color on the charcoal-and-sea-green ramp in the frontmatter; add a step of the same green before adding a hue.
 - **Do** use JetBrains Mono with tabular numerals for dates, tags, lap times, and positions, and nowhere else.
 - **Do** separate content with 1px Hairline rules and section padding (2.5rem / 3.5rem), not containers.
-- **Do** keep row hover to the full set: raised surface, row-lift shadow, siblings at 0.55 opacity, desktop hover pointers only.
+- **Do** keep row hover to the full set: raised surface, row-lift shadow, siblings at 0.8 opacity, desktop hover pointers only.
 - **Do** use the single ease-out curve (`cubic-bezier(0.16, 1, 0.3, 1)`) for every transition, and honor reduced motion.
 - **Do** keep hit targets at 2.75rem minimum for buttons and social links.
 

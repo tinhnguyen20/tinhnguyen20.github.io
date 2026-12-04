@@ -59,7 +59,7 @@ export default {
                 </div>
                 <div>
                     <dt>Gardening</dt>
-                    <dd>The slowest feedback loop in my life. A bad deploy shows up in minutes; a bad watering schedule shows up in three weeks.</dd>
+                    <dd>Heirloom and cherry tomatoes, eggplants, dragon fruit, nectarines.</dd>
                 </div>
             </dl>
         `;

@@ -16,10 +16,11 @@ function contactActions() {
             `<a class="btn btn-primary" href="mailto:${site.email}">${icons.mail()}Email me</a>`
         );
     }
-    // Resume download disabled for now (see js/site.js).
-    // actions.push(
-    //     `<a class="btn ${site.email ? "btn-quiet" : "btn-primary"}" href="${site.resumeUrl}" download="Truong-Tinh-Nguyen-Resume-2026.pdf">${icons.download()}Resume</a>`
-    // );
+    if (site.resumeUrl) {
+        actions.push(
+            `<a class="btn ${site.email ? "btn-quiet" : "btn-primary"}" href="${site.resumeUrl}" download="Truong-Tinh-Nguyen-Resume-2026.pdf">${icons.download()}Resume</a>`
+        );
+    }
     return actions.join("");
 }
 

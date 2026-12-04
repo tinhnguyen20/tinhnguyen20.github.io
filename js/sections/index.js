@@ -5,4 +5,4 @@ import hobbies from "./hobbies.js";
 
 // Add new sections here; the nav and the page pick them up automatically.
 // Each section exports { id, label, title?, render() }.
-export const sections = [about, experience, projects, hobbies];
+export const sections = [about, projects, experience, hobbies];

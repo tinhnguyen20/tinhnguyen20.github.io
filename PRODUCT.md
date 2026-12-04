@@ -25,7 +25,7 @@ Static GitHub Pages site with no build step. Plain HTML, CSS, and ES-module Java
 ## Capabilities and Constraints
 
 - Must run as static files on GitHub Pages; local preview with `python3 -m http.server`.
-- Sections: About, Experience, Projects, Hobbies, plus a contact close.
+- Sections: About, Projects (own projects first), Experience, Hobbies, plus a contact close.
 - Contact: GitHub (github.com/tinhnguyen20), email (set in `js/site.js`; the site hides email links when it is empty), and a resume download (disabled for now; the code is commented out in `js/site.js` and `js/app.js`).
 - LinkedIn link: not included for now.
 
