@@ -78,6 +78,62 @@ contentEl.innerHTML = `
 actionsEl.innerHTML = contactActions();
 socialsEl.innerHTML = socialLinks();
 
+// ---- Viewer for example pages and app screenshots ----
+
+function setUpViewer() {
+    const viewer = document.createElement("dialog");
+    if (typeof viewer.showModal !== "function") return;
+    viewer.className = "viewer";
+    viewer.setAttribute("aria-labelledby", "viewer-title");
+    viewer.innerHTML = `
+        <div class="viewer-bar">
+            <h2 class="viewer-title" id="viewer-title"></h2>
+            <div class="viewer-links">
+                <a class="btn btn-primary" data-link="html" target="_blank" rel="noopener"></a>
+                <a class="btn btn-quiet" data-link="pdf" target="_blank" rel="noopener">PDF</a>
+                <button class="btn btn-quiet" type="button" data-close>Close</button>
+            </div>
+        </div>
+        <div class="viewer-sheet" tabindex="0"><img alt=""></div>
+    `;
+    document.body.append(viewer);
+
+    const image = viewer.querySelector("img");
+    const html = viewer.querySelector('[data-link="html"]');
+
+    contentEl.addEventListener("click", (event) => {
+        const page = event.target.closest("a.page, a.shot");
+        // Leave modified clicks alone so "open in new tab" still works.
+        if (!page || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        const { caption, alt, pdf, html: htmlUrl, htmlLabel } = page.dataset;
+        viewer.querySelector(".viewer-title").textContent = caption;
+        // Example pages are Letter renders; screenshots carry their own size.
+        const { width = 857, height = 1110 } = page.dataset;
+        image.width = width;
+        image.height = height;
+        // Retina screenshots display at half their pixels.
+        image.style.maxWidth = `${page.matches(".shot") ? Math.round(width / (Number(height) > Number(width) ? 1.7 : 1)) : width}px`;
+        image.src = page.getAttribute("href");
+        image.alt = alt;
+        const pdfLink = viewer.querySelector('[data-link="pdf"]');
+        pdfLink.hidden = !pdf;
+        if (pdf) pdfLink.href = pdf;
+        html.hidden = !htmlUrl;
+        if (htmlUrl) html.href = htmlUrl;
+        html.textContent = htmlLabel;
+        viewer.showModal();
+        viewer.querySelector(".viewer-sheet").scrollTop = 0;
+    });
+
+    viewer.addEventListener("click", (event) => {
+        // A click on the dialog element itself is a click on the backdrop.
+        if (event.target === viewer || event.target.closest("[data-close]")) viewer.close();
+    });
+}
+
+setUpViewer();
+
 // ---- Scroll-spy: highlight the nav item for the section in view ----
 
 const navLinks = new Map(

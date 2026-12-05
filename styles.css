@@ -619,6 +619,296 @@ a:hover {
     text-wrap: pretty;
 }
 
+/* ---------- Skill usage and example pages ---------- */
+
+.row-body .shell-block {
+    margin: 1rem 0 0;
+    padding: 0.8rem 1rem;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    background: var(--on-accent);
+    color: var(--bone);
+    font: 500 0.8125rem/1.7 var(--mono);
+    white-space: pre-wrap;
+    overflow-wrap: break-word;
+}
+.shell-block code,
+.inline-cmd {
+    font-family: var(--mono);
+}
+/* Hanging indent, so wrapped lines sit clear of the "$". */
+.shell-block code {
+    display: block;
+    padding-left: 2ch;
+    text-indent: -2ch;
+}
+.shell-ps {
+    color: var(--muted);
+    user-select: none;
+}
+.shell-cmd {
+    color: var(--accent);
+}
+.shell-arg {
+    color: var(--bone);
+}
+.inline-cmd {
+    padding: 0.1rem 0.4rem;
+    border-radius: 4px;
+    background: var(--on-accent);
+    color: var(--bone);
+    font-size: 0.8125rem;
+    white-space: nowrap;
+}
+
+/* Above the row-wide title link, so these stay selectable and clickable. */
+.shell-block,
+.inline-cmd,
+.pages {
+    position: relative;
+    z-index: 1;
+}
+
+.row-body .pages {
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: 62%;
+    gap: 0.75rem;
+    margin: 1rem 0 0;
+    /* Room for focus rings inside the scroller. */
+    padding: 5px;
+    margin-inline: -5px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-padding-inline: 5px;
+    list-style: none;
+}
+@media (min-width: 640px) {
+    .row-body .pages {
+        grid-auto-columns: calc((100% - 1.5rem) / 3);
+    }
+}
+.row-body .pages li {
+    margin: 0;
+    padding: 0;
+    scroll-snap-align: start;
+}
+.page {
+    display: block;
+    color: var(--muted);
+    font-size: 0.8125rem;
+    line-height: 1.45;
+    text-decoration: none;
+    cursor: zoom-in;
+}
+.page img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 17 / 22;
+    margin-bottom: 0.5rem;
+    border-radius: 4px;
+    background: #fff;
+    transition: transform 0.3s var(--ease-out);
+}
+.page:hover {
+    color: var(--accent);
+}
+.page:hover img {
+    transform: translateY(-3px);
+}
+
+.viewer {
+    width: min(54rem, 100% - 2rem);
+    max-width: none;
+    height: calc(100dvh - 2rem);
+    max-height: none;
+    padding: 0;
+    overflow: hidden;
+    border: 1px solid var(--line-strong);
+    border-radius: 8px;
+    background: var(--ground);
+    color: var(--body);
+}
+.viewer[open] {
+    display: flex;
+    flex-direction: column;
+}
+.viewer::backdrop {
+    background: rgb(10 13 11 / 0.82);
+}
+html:has(.viewer[open]) {
+    overflow: hidden;
+}
+.viewer-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem 1rem;
+    padding: 0.75rem 1rem;
+    border-bottom: 1px solid var(--line);
+}
+.viewer-title {
+    margin: 0;
+    color: var(--bone);
+    font-size: 1.0625rem;
+    font-weight: 600;
+}
+.viewer-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+.viewer-links [hidden] {
+    display: none;
+}
+button.btn {
+    background: transparent;
+    cursor: pointer;
+}
+.viewer-sheet {
+    flex: 1;
+    min-height: 0;
+    padding: 1rem;
+    overflow: auto;
+    overscroll-behavior: contain;
+}
+.viewer-sheet img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0 auto;
+    background: #fff;
+}
+
+/* ---------- Device mockups ---------- */
+
+/* Drawn hardware, sized in cqi so both devices scale as one composition. */
+.row-body .devices {
+    position: relative;
+    z-index: 1;
+    margin: 1.25rem 0 0;
+    padding-bottom: 2.25rem;
+    container-type: inline-size;
+}
+.laptop-lid {
+    padding: 1.5cqi 1.3cqi 1.9cqi;
+    border: 1px solid #56605a;
+    border-radius: 2.4cqi 2.4cqi 0.4cqi 0.4cqi;
+    background: #080a09;
+}
+.laptop-screen {
+    overflow: hidden;
+    border-radius: 0.5cqi;
+    background: #fdfdfb;
+}
+.laptop-bar {
+    display: flex;
+    align-items: center;
+    gap: 0.8cqi;
+    height: 3.8cqi;
+    padding: 0 1.4cqi;
+    border-bottom: 1px solid #dcded8;
+    background: #e9ebe6;
+}
+.laptop-bar i {
+    width: 1.1cqi;
+    height: 1.1cqi;
+    border-radius: 50%;
+    background: #b4bab3;
+}
+.laptop-bar span {
+    margin: 0 auto;
+    padding: 0 4cqi;
+    border-radius: 0.6cqi;
+    background: #fdfdfb;
+    color: #4d544f;
+    font: 500 1.7cqi/2.6cqi var(--sans);
+}
+/* The aluminium deck: wider than the lid, with the thumb notch. */
+.laptop-base {
+    position: relative;
+    width: 108%;
+    height: 2.3cqi;
+    margin-left: -4%;
+    border-radius: 0.3cqi 0.3cqi 2cqi 2cqi;
+    background: linear-gradient(#a9b2ac, #6d766f 45%, #333a35);
+    box-shadow: 0 2.5cqi 3cqi -1.5cqi rgb(0 0 0 / 0.7);
+}
+.laptop-base::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 42%;
+    width: 16%;
+    height: 45%;
+    border-radius: 0 0 1cqi 1cqi;
+    background: #4b534d;
+}
+/* Inset so the wider deck stays inside the column. */
+.laptop {
+    margin-left: 3.7%;
+    width: 88%;
+}
+.phone {
+    position: absolute;
+    right: 0;
+    bottom: 2.25rem;
+    width: 24%;
+    padding: 1cqi;
+    border: 1px solid #77817a;
+    border-radius: 4.6cqi;
+    background: #080a09;
+    box-shadow: -1.5cqi 2cqi 4cqi -1cqi rgb(0 0 0 / 0.8);
+}
+.phone-screen {
+    overflow: hidden;
+    border-radius: 3.6cqi;
+    background: #f6f7f1;
+}
+.phone-status {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 3.8cqi;
+    padding-top: 0.4cqi;
+}
+.phone-status i {
+    width: 32%;
+    height: 2.3cqi;
+    border-radius: 999px;
+    background: #080a09;
+}
+.shot {
+    display: block;
+    overflow: hidden;
+    cursor: zoom-in;
+}
+.shot img {
+    display: block;
+    /* Trims the capture's hairline edge. */
+    width: 100.8%;
+    max-width: none;
+    height: auto;
+    margin: -0.2% -0.4% 0;
+    transition: filter 0.25s var(--ease-out);
+}
+.shot:hover img {
+    filter: brightness(0.94);
+}
+.shot:focus-visible {
+    outline-offset: -3px;
+}
+.devices figcaption {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    color: var(--muted);
+    font-size: 0.8125rem;
+    line-height: 1.45;
+}
+
 /* ---------- Off the clock: timing sheet ---------- */
 
 .timing {
@@ -832,4 +1122,33 @@ a:hover {
     clip: rect(0 0 0 0);
     white-space: nowrap;
     border: 0;
+}
+
+/* Phones: one row of compact viewer controls, and a dialog only as tall as its page. */
+@media (max-width: 639px) {
+    .viewer {
+        height: fit-content;
+        max-height: calc(100dvh - 2rem);
+    }
+    .viewer-links {
+        width: 100%;
+        flex-wrap: nowrap;
+    }
+    .viewer-links .btn {
+        padding-inline: 0.8rem;
+        white-space: nowrap;
+    }
+    .viewer-sheet {
+        padding: 0.5rem;
+    }
+}
+
+/* The device caption wraps to two lines on phones; keep it clear of the deck. */
+@media (max-width: 639px) {
+    .row-body .devices {
+        padding-bottom: 3.25rem;
+    }
+    .phone {
+        bottom: 3.25rem;
+    }
 }

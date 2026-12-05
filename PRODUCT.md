@@ -40,7 +40,7 @@ Static GitHub Pages site with no build step. Plain HTML, CSS, and ES-module Java
 - Work history and quantified bullets in `js/sections/experience.js` (Cisco 2020–2025, Accenture, Unity).
 - Project descriptions for AgentOS, Colligo, Frontier, and rootedbranches.app in the About copy.
 - HPDE facts: 30+ track days since 2021, '99 NB and '21 ND Miatas, best laps of 1:58 at Sonoma (both cars), 1:28 at Thunderhill West, 1:49 at Laguna Seca, and 2:10 at Buttonwillow.
-- Absent, so never fabricate: testimonials, metrics beyond those listed, project screenshots, LinkedIn URL.
+- Absent, so never fabricate: testimonials, metrics beyond those listed, LinkedIn URL. Project screenshots exist only for the skills and Rootedbranches (`examples/`).
 
 ## Product Principles
 

@@ -240,11 +240,22 @@ A hairline-gridded table for track-day data. Cells sit on the ground inside a 1p
 ### Availability line
 A Sea Green line at 0.9375rem led by an 0.5rem Sea Green dot. Appears once, in the intro.
 
+### Output Pages
+Used in project rows to show what a tool produces.
+- **Command:** the shell line that starts the tool (`$ claude "..."`) in Data mono on a Pit Black block with a hairline border and 6px corners; the command name is Sea Green, the `$` is Lichen and not selectable. Slash commands mentioned in prose get the same ground as an inline chip.
+- **Thumbnails:** real output pages at Letter proportion with 4px corners and a Lichen caption. Three across; a scroll-snap strip below 640px. Hover lifts the page 3px.
+- **Viewer:** a native dialog on the ground color with the full page, its PDF, and the live HTML when there is one.
+
+### Device Mockups
+Used in a project row to show a running app.
+- **Hardware:** a laptop and an overlapping phone drawn in CSS, near-black bezels with a green-grey metal rim and deck. No vendor logos. Sizes are in `cqi` so the pair scales together.
+- **Screens:** real screenshots in the app's own light palette, with a drawn browser bar or phone status bar. Selecting one opens the shared viewer.
+
 ## Do's and Don'ts
 
 ### Do:
 - **Do** keep every color on the charcoal-and-sea-green ramp in the frontmatter; add a step of the same green before adding a hue.
-- **Do** use JetBrains Mono with tabular numerals for dates, tags, lap times, and positions, and nowhere else.
+- **Do** use JetBrains Mono with tabular numerals for dates, tags, lap times, and positions, and typed commands, and nowhere else.
 - **Do** separate content with 1px Hairline rules and section padding (2.5rem / 3.5rem), not containers.
 - **Do** keep row hover to the full set: raised surface, row-lift shadow, siblings at 0.8 opacity, desktop hover pointers only.
 - **Do** use the single ease-out curve (`cubic-bezier(0.16, 1, 0.3, 1)`) for every transition, and honor reduced motion.
