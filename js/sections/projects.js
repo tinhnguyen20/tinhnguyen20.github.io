@@ -115,7 +115,7 @@ const groups = [
     },
     {
         label: "At Cisco",
-        intro: "In an incubation team, I went from networking platforms to the infrastructure and tools for running LLMs.",
+        intro: "In an incubation team, I went from developing networking management and automation platforms to the infrastructure and tools for running LLMs.",
         projects: [
             {
                 name: "Colligo",
